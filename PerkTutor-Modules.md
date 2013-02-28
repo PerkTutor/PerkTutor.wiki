@@ -3,7 +3,8 @@
 * Calculate tool trajectory performance metrics
 
 ### Target Fiducials
-
+* Defines target points within the RAS coordinate system
+* Success if the user hits all targets with a tracked tool
 
 ### Transform Recorder
 * Save a log of recorded tool trajectory transforms
