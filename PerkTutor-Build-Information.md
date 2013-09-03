@@ -19,6 +19,7 @@ Follow instructions on Slicer website (www.slicer.org) to build Slicer 4
 1. Start Slicer 4 (Slicer-Debug/Slicer-build/Slicer.exe or Slicer-Release/Slicer-build/Slicer.exe).
 1. Click on the "Edit / Application Setting / Modules " menu.
 1. Choose the PerkTutor build folder (PerkTutor-Debug/inner-build/lib/Slicer-4.2/qt-loadable-modules/Debug or PerkTutor-Release/inner-build/lib/Slicer-4.2/qt-loadable-modules/Release).
+1. To debug, open the PerkTutor.sln file in the PerkTutor-Debug/inner-build or PerkTutor-Release/inner-build folder in Visual Studio.
 
 ## Debugging Individual Modules
 
