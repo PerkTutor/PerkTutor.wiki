@@ -4,6 +4,8 @@ Welcome to the wiki for the Perk Tutor extension! The Perk Tutor is an extension
 
 [PerkTutor Modules](https://github.com/PerkTutor/PerkTutor/wiki/PerkTutor-Modules)
 
+[PerkTutor Tutorials](https://github.com/PerkTutor/PerkTutor/wiki/PerkTutor-Tutorials)
+
 [PerkTutor Build Information](https://github.com/PerkTutor/PerkTutor/wiki/PerkTutor-Build-Information)
 
 [PerkTutor Overview Webpage](http://perktutor.github.io)
