@@ -10,7 +10,5 @@ Welcome to the wiki for the Perk Tutor extension! The Perk Tutor is an extension
 
 [PerkTutor Overview Webpage](http://perktutor.github.io)
 
-
-
-Feature request? Bug? Question? To contact us, please use the Github issue tracker (exclamation mark on the right-hand side menu).
+Feature request? Bug? Question? Please use the Github issue tracker (exclamation mark on the right-hand side menu).
 
