@@ -1,1 +1,45 @@
-No tutorials are available at this time.
+
+## PerkTutor Complete Setup
+
+### First Time Perk Tutor Setup
+
+#### Tracking Computer
+
+1. Go to the [PLUS Page](https://www.assembla.com/spaces/plus/wiki) and grab a copy of the PlusApp software package and install it. Note: Nightly packages are not released, ask a PLUS developer if you need a package other than one of the stable releases available on the download page.
+1. Prepare a configuration file for the PlusServer associated with your hardware setup. Ensure there is an OpenIGTLinkServer XML element for PlusServer. Note: PLUS configuration files are not necessarily backwards compatible; examples are available on the PLUS page.
+1. If you have a tracked stylus, use fCal to compute the StylusToStylusTip transform.
+1. If you have a tracked ultrasound probe, use fCal to compute the PhantomToReference and ImageToProbe transforms.
+1. If desired, create a batch file to start the PlusServer with your PLUS configuration file.
+
+#### Laptop Computer
+
+1. Download and install [3D Slicer](http://www.slicer.org). The version should be from December 11, 2013 or later.
+1. Install the [PerkTutor](http://perktutor.org) and [SlicerIGT](http://slicerigt.org) extensions from the Slicer Extension Manager.
+1. Connect to the PlusServer using the [OpenIGTLinkIF module](http://www.slicer.org/slicerWiki/index.php/Documentation/4.3/Modules/OpenIGTLinkIF).
+1. If you have a phantom model, perform phantom registration using the Fiducial Registration Wizard module.
+1. Save the Slicer scene, so you don't have to do these steps again.
+
+### Every Time Perk Tutor Setup
+
+#### Tracking Computer
+
+1. Connect the tracking equipment to the tracking computer.
+1. Plug in the sensors in the order specified in your PLUS configuration file.
+1. Start the PlusServer with your PLUS configuration file (or run the batch file if you created one).
+
+#### Laptop Computer
+
+1. Start 3D Slicer.
+1. Open your saved Slicer scene file.
+
+
+### Network Connection between Computers
+
+1. Connect an ethernet cable between the two computers.
+1. Set the IP address of the tracking computer to 192.168.0.101.
+1. Set the IP address of the Slicer computer to e.g. 192.168.0.102.
+
+### Optional Steps
+
+* Use a wireless keyboard and mouse for both computers.
+* Install [IrfanView](http://www.irfanview.com/) on both computers to save screenshots for research and/or bug reports.
