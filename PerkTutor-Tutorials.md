@@ -1,4 +1,3 @@
-
 ## PerkTutor Complete Setup
 
 ### First Time Perk Tutor Setup
@@ -43,3 +42,20 @@
 
 * Use a wireless keyboard and mouse for both computers.
 * Install [IrfanView](http://www.irfanview.com/) on both computers to save screenshots for research and/or bug reports.
+
+
+## PerkTutor for Needle Performance Evaluation and Automatic Instruction
+
+Note: This tutorial assumes you have finished the PerkTutor complete setup.
+
+### Expert Phase
+
+1. Record one or more expert procedures using the Transform Recorder module (see [Transform Recorder tutorials](https://github.com/PerkTutor/TransformRecorder/wiki/Tutorials)).
+1. Evaluate expert performance metrics using the Perk Evaluator module (see [Perk Evaluator tutorials](https://github.com/PerkTutor/PerkEvaluator/wiki/Tutorials)).
+1. Manually add messages to the recorded expert procedure(s) indicating when tasks in the surgical workflow begin using the PerkEvaluator (see [Perk Evaluator tutorials](https://github.com/PerkTutor/PerkEvaluator/wiki/Tutorials)).
+1. Train a workflow segmentation algorithm using the Workflow Segmentation module (see [Workflow Segmentation tutorials](https://github.com/PerkTutor/WorkflowSegmentation/wiki/Tutorials)).
+
+### Novice Phase
+
+1. Provide real-time automatic instruction using the Workflow Segmentation module with the workflow segmentation algorithm trained with expert data (see [Workflow Segmentation tutorials](https://github.com/PerkTutor/WorkflowSegmentation/wiki/Tutorials)).
+1. Evaluate novice performance metrics using the Perk Evaluator module and compare with expert performance metrics (see [Perk Evaluator tutorials](https://github.com/PerkTutor/PerkEvaluator/wiki/Tutorials)).
