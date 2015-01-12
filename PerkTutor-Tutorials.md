@@ -4,15 +4,16 @@
 
 #### Tracking Computer
 
-1. Go to the [PLUS Page](https://www.assembla.com/spaces/plus/wiki) and grab a copy of the PlusApp software package and install it. Note: Nightly packages are not released, ask a PLUS developer if you need a package other than one of the stable releases available on the download page.
-1. Prepare a configuration file for the PlusServer associated with your hardware setup. Ensure there is an OpenIGTLinkServer XML element for PlusServer. Note: PLUS configuration files are not necessarily backwards compatible; examples are available on the PLUS page.
+1. Go to the [PLUS Page](https://www.assembla.com/spaces/plus/wiki) and install a copy of the PlusApp software package.
+1. Prepare a configuration file for the PlusServer associated with your hardware setup. Ensure there is an OpenIGTLinkServer XML element for PlusServer.
+  * Note: PLUS configuration files are not necessarily backwards compatible; examples are available on the PLUS page.
 1. If you have a tracked stylus, use fCal to compute the StylusToStylusTip transform.
 1. If you have a tracked ultrasound probe, use fCal to compute the PhantomToReference and ImageToProbe transforms.
 1. If desired, create a batch file to start the PlusServer with your PLUS configuration file.
 
 #### Laptop Computer
 
-1. Download and install [3D Slicer](http://www.slicer.org). The version should be from December 11, 2013 or later.
+1. Download and install a recent version of [3D Slicer](http://www.slicer.org).
 1. Install the [PerkTutor](http://perktutor.org) and [SlicerIGT](http://slicerigt.org) extensions from the Slicer Extension Manager.
 1. Connect to the PlusServer using the [OpenIGTLinkIF module](http://www.slicer.org/slicerWiki/index.php/Documentation/4.3/Modules/OpenIGTLinkIF).
 1. If you have a phantom model, perform phantom registration using the Fiducial Registration Wizard module.
@@ -59,3 +60,11 @@ Note: This tutorial assumes you have finished the PerkTutor complete setup.
 
 1. Provide real-time automatic instruction using the Workflow Segmentation module with the workflow segmentation algorithm trained with expert data (see [Workflow Segmentation tutorials](https://github.com/PerkTutor/WorkflowSegmentation/wiki/Tutorials)).
 1. Evaluate novice performance metrics using the Perk Evaluator module and compare with expert performance metrics (see [Perk Evaluator tutorials](https://github.com/PerkTutor/PerkEvaluator/wiki/Tutorials)).
+
+
+## Module Tutorials
+
+* [Perk Evaluator](https://github.com/PerkTutor/PerkEvaluator/wiki/Tutorials)
+* [Transform Recorder](https://github.com/PerkTutor/TransformRecorder/wiki/Tutorials)
+* [Tissue Model Creator](https://github.com/PerkTutor/TissueModelCreator/wiki/Tutorials)
+* [Workflow Segmentation](https://github.com/PerkTutor/WorkflowSegmentation/wiki/Tutorials)
