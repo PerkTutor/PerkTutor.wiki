@@ -25,3 +25,9 @@ Follow instructions on Slicer website (www.slicer.org) to build Slicer 4
 1. Specify the executable to run from Visual Studio to be Slicer-Debug/Slicer-build/bin/Debug/SlicerApp-real.exe or Slicer-Release/Slicer-build/bin/Release/SlicerApp-real.exe.
 
 Note: Building and debugging modules individually is no longer recommended due to dependencies between the PerkTutor modules.
+
+## Testing PerkTutor Extension
+
+1. Open a command prompt in the folder PerkTutor-Debug/inner-build or PerkTutor-Release/inner-build.
+1. Execute the command: ```ctest -C Debug -D Experimental``` for Debug builds, or ```ctest -C Release -D Experimental``` for Release builds.
+1. Results will automatically appear on the [Slicer dashboard](http://slicer.cdash.org/index.php?project=Slicer4). Alternatively, results can be found in the folder PerkTutor-Debug/inner-build/Testing or PerkTutor-Debug/inner-build/Testing under the appropriate timestamp.
