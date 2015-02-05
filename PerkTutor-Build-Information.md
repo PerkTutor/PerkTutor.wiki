@@ -20,7 +20,7 @@ Follow instructions on Slicer website (www.slicer.org) to build Slicer 4
 1. Build the ALL_BUILD in the PerkTutor solution file. This automatically clones the source code for all modules and compiles them.
 1. Start Slicer 4 (Slicer-Debug/Slicer-build/Slicer.exe or Slicer-Release/Slicer-build/Slicer.exe).
 1. Click on the "Edit / Application Setting / Modules " menu.
-1. Choose the PerkTutor build folder (PerkTutor-Debug/inner-build/lib/Slicer-4.4/qt-loadable-modules/Debug or PerkTutor-Release/inner-build/lib/Slicer-4.4/qt-loadable-modules/Release).
+1. Choose the PerkTutor build folders for both the loadable modules and the scripted modules (PerkTutor-Debug/inner-build/lib/Slicer-4.4/qt-loadable-modules/Debug and PerkTutor-Debug/inner-build/lib/Slicer-4.4/qt-scripted-modules or PerkTutor-Release/inner-build/lib/Slicer-4.4/qt-loadable-modules/Release and PerkTutor-Release/inner-build/lib/Slicer-4.4/qt-scripted-modules).
 1. To debug, again start Visual Studio from the Slicer 4 build folder (Slicer-Debug/Slicer-build or Slicer-Release/Slicer-build) using the command ```Slicer.exe --VisualStudio``` in the Windows command prompt. Open the PerkTutor.sln file in the PerkTutor-Debug/inner-build or PerkTutor-Release/inner-build folder in this instance of Visual Studio.
 1. Specify the executable to run from Visual Studio to be Slicer-Debug/Slicer-build/bin/Debug/SlicerApp-real.exe or Slicer-Release/Slicer-build/bin/Release/SlicerApp-real.exe.
 
