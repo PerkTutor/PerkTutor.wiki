@@ -27,7 +27,7 @@ Follow instructions on Slicer website (www.slicer.org) to build Slicer 4
 1. Open the ```PerkTutor.sln``` file from the ```<PerkTutorBuild>``` folder in this instance of Visual Studio.
 1. Build the ALL_BUILD in the PerkTutor solution file (this automatically clones the source code for all modules and compiles them).
 1. To run, again start Visual Studio from the ```<SlicerBuild>``` folder, using the command ```Slicer.exe --VisualStudio``` in the Windows command prompt. 
-1. Open the ```PerkTutor.sln``` file in the ```<PerkTutorBuild>``` folder in this instance of Visual Studio.
+1. Open the ```PerkTutor.sln``` file in the ```<PerkTutorBuild>/inner-build``` folder in this instance of Visual Studio.
 1. Run Slicer from Visual Studio, selecting ```<SlicerBuild>/bin/<build-type>/SlicerApp-real.exe``` as the executable.
 1. Open the Application Settings menu (Edit->Application Setting->Modules) and choose the PerkTutor build folders for **both** the loadable modules and the scripted modules (```<PerkTutorBuild>/inner-build/lib/Slicer-4.4/qt-loadable-modules/<build-type>``` and ```<PerkTutorBuild>/inner-build/lib/Slicer-4.4/qt-scripted-modules```).
 1. Re-run Slicer from Visual Studio.
