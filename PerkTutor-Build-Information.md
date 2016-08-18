@@ -1,13 +1,21 @@
+The Perk Tutor can be built on Linux, Mac OS X, and Windows. The following instructions apply only to builds on Windows. If you successfully build the Perk Tutor on Linux or Mac OS X, please add the appropriate instructions here.
+
 ## Prerequisites
 
 ### Operating System
-64-bit Windows 7, 64-bit Windows 8
+* Windows 7 (64-bit)
+* Windows 8 (64-bit)
+* Windows 10 (64-bit)
 
 ### Compiler
-Visual Studio 2008 Professional (X64 Compilers and Tools)
+* Visual Studio 2008 Professional (X64 Compilers and Tools)
+* Visual Studio 2013 Professional (X64 Compilers and Tools)
 
-### Slicer 4
-Follow instructions on Slicer website (www.slicer.org) to build Slicer 4
+### Make
+* CMake 3.3.1 (or newer)
+
+### Slicer
+Follow instructions on Slicer website (www.slicer.org) to build Slicer.
 
 ### Assumptions
 
@@ -29,13 +37,12 @@ Follow instructions on Slicer website (www.slicer.org) to build Slicer 4
 1. To run, again start Visual Studio from the ```<SlicerBuild>``` folder, using the command ```Slicer.exe --VisualStudio``` in the Windows command prompt. 
 1. Open the ```PerkTutor.sln``` file in the ```<PerkTutorBuild>/inner-build``` folder in this instance of Visual Studio.
 1. Run Slicer from Visual Studio, selecting ```<SlicerBuild>/bin/<build-type>/SlicerApp-real.exe``` as the executable.
-1. Open the Application Settings menu (Edit->Application Setting->Modules) and choose the PerkTutor build folders for **both** the loadable modules and the scripted modules (```<PerkTutorBuild>/inner-build/lib/Slicer-4.4/qt-loadable-modules/<build-type>``` and ```<PerkTutorBuild>/inner-build/lib/Slicer-4.4/qt-scripted-modules```).
+1. Open the Application Settings menu (Edit->Application Setting->Modules) and choose the PerkTutor build folders for **both** the loadable modules and the scripted modules (```<PerkTutorBuild>/inner-build/lib/Slicer-4.5/qt-loadable-modules/<build-type>``` and ```<PerkTutorBuild>/inner-build/lib/Slicer-4.5/qt-scripted-modules```).
 1. Re-run Slicer from Visual Studio.
 
 Note: Building and debugging modules individually is no longer recommended due to dependencies between the PerkTutor modules.
 
 ## Testing PerkTutor Extension
 
-1. Open a command prompt in the folder ```<PerkTutorBuild>/inner-build```
-1. Execute the command: ```ctest -C <build-type> -D Experimental```.
+1. Build the ```RUN_TESTS``` project in the ```PerkTutor.sln``` solution in the ```<PerkTutorBuild>/inner-build``` folder.
 1. Results will automatically appear on the [Slicer dashboard](http://slicer.cdash.org/index.php?project=Slicer4). Alternatively, results can be found in the folder ```<PerkTutorBuild>/inner-build/Testing``` under the appropriate timestamp.
