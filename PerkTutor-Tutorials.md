@@ -1,6 +1,6 @@
 ## Navigation System Setup
 
-Please see the [SlicerIGT user tutorials](http://www.slicerigt.org/wp/user-tutorial/) for instructions on how to set up an image-guided navigation system using [3D Slicer](www.slicer.org) and [PLUS](www.plustoolkit.org).
+Please see the [SlicerIGT user tutorials](http://www.slicerigt.org/wp/user-tutorial/) for instructions on how to set up an image-guided navigation system using [3D Slicer](https://www.slicer.org/) and [PLUS](http://www.plustoolkit.org).
 
 To use the Perk Tutor, the most pertinent tutorials are:
 
