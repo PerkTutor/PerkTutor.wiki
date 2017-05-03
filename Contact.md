@@ -1,4 +1,4 @@
-If you would like to ask a question, request a feature, or report a bug, please use the issue tracker:
+To ask a question, request a feature, or report a bug, please use the issue tracker:
 
 [Issue Tracker](https://github.com/PerkTutor/PerkTutor/issues/new)
 
