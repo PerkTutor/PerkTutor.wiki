@@ -23,13 +23,13 @@ This tutorial is for evaluating operator performance relative to a benchmark usi
 
 1. Set up the desired navigation system, following the Navigation System Setup tutorial.
 1. Identify the transforms you need to record, based on the performance metrics you want to evaluate.
-1. Record the desired transforms for several expert procedures using the Transform Recorder module, as described on the [Transform Recorder tutorials page](https://github.com/PerkTutor/TransformRecorder/wiki/Tutorials).
-1. Evaluate the recorded expert procedures using the desired performance metrics with the Perk Evaluator module, as described on the [Perk Evaluator tutorials page](https://github.com/PerkTutor/PerkEvaluator/wiki/Tutorials).
+1. Record the desired transforms for several expert procedures using the Transform Recorder module. See: [Transform Recorder tutorials](https://github.com/PerkTutor/PerkTutor/wiki/Tutorials:-Transform-Recorder).
+1. Evaluate the recorded expert procedures using the desired performance metrics with the Perk Evaluator module. See: [Perk Evaluator tutorials](https://github.com/PerkTutor/PerkTutor/wiki/Tutorials:-Perk-Evaluator).
 
 ### Novice Phase
 
-1. Record the desired transforms for several novice procedures using the Transform Recorder module, as described on the [Transform Recorder tutorials page](https://github.com/PerkTutor/TransformRecorder/wiki/Tutorials), using the same method as during the expert recording phase.
-1. Evaluate the recorded novice procedures using the desired performance metrics with the Perk Evaluator module, as described on the [Perk Evaluator tutorials page](https://github.com/PerkTutor/PerkEvaluator/wiki/Tutorials), using the same method as during the expert recording phase.
+1. Record the desired transforms for several novice procedures using the Transform Recorder module, using the same method as during the expert recording phase. See: [Transform Recorder tutorials](https://github.com/PerkTutor/PerkTutor/wiki/Tutorials:-Transform-Recorder).
+1. Evaluate the recorded novice procedures using the desired performance metrics with the Perk Evaluator module, using the same method as during the expert recording phase. See: [Perk Evaluator tutorials](https://github.com/PerkTutor/PerkTutor/wiki/Tutorials:-Perk-Evaluator).
 1. Compare the novice performance metric results to the expert benchmark.
 
 
@@ -40,21 +40,21 @@ This tutorial is for providing automatic instruction to an operator using the Pe
 ### Expert Phase
 
 1. Set up the desired navigation system, following the Navigation System Setup tutorial.
-1. Create an XML file describing the workflow of the procedure (see: [Procedure definition file format](https://github.com/PerkTutor/WorkflowSegmentation/wiki/File-Formats)). Examples are already available for many image-guided needle interventions.
-1. Record the desired transforms identified in the procedure definition file for several expert procedures using the Transform Recorder module, as described on the [Transform Recorder tutorials page](https://github.com/PerkTutor/TransformRecorder/wiki/Tutorials).
-1. Manually add messages to the recorded expert procedures indicating when tasks in the surgical workflow begin, using the Perk Evaluator module, as described on the [Perk Evaluator tutorials page](https://github.com/PerkTutor/PerkEvaluator/wiki/Tutorials).
-1. Using the procedure definition and annotated expert procedures, train a workflow segmentation algorithm for automatic instruction using the Workflow Segmentation module, as described on the [Workflow Segmentation tutorials page](https://github.com/PerkTutor/WorkflowSegmentation/wiki/Tutorials).
+1. Create an XML file describing the workflow of the procedure. See: [Procedure Workflow Definition](https://github.com/PerkTutor/PerkTutor/wiki/File-Formats). Examples are already available for many image-guided needle interventions.
+1. Record the desired transforms identified in the procedure definition file for several expert procedures using the Transform Recorder module. See: [Transform Recorder tutorials](https://github.com/PerkTutor/PerkTutor/wiki/Tutorials:-Transform-Recorder).
+1. Manually add messages to the recorded expert procedures indicating when tasks in the surgical workflow begin, using the Perk Evaluator module. See: [Perk Evaluator tutorials](https://github.com/PerkTutor/PerkTutor/wiki/Tutorials:-Perk-Evaluator).
+1. Using the procedure definition and annotated expert procedures, train a workflow segmentation algorithm for automatic instruction using the Workflow Segmentation module. See: [Workflow Segmentation tutorials](https://github.com/PerkTutor/PerkTutor/wiki/Tutorials:-Workflow-Segmentation).
 
 ### Novice Phase
 
-1. Using the procedure definition and the trained workflow segmentation algorithm, provide real-time, automatic instruction with the Workflow Segmentation module, as described on the [Workflow Segmentation tutorials page](https://github.com/PerkTutor/WorkflowSegmentation/wiki/Tutorials).
+1. Using the procedure definition and the trained workflow segmentation algorithm, provide real-time, automatic instruction with the Workflow Segmentation module. See: [Workflow Segmentation tutorials](https://github.com/PerkTutor/PerkTutor/wiki/Tutorials:-Workflow-Segmentation).
 
 
 ## Module Tutorials
 
 The following pages provide module-specific tutorials.
 
-* [Perk Evaluator](https://github.com/PerkTutor/PerkEvaluator/wiki/Tutorials)
-* [Transform Recorder](https://github.com/PerkTutor/TransformRecorder/wiki/Tutorials)
-* [Tissue Model Creator](https://github.com/PerkTutor/TissueModelCreator/wiki/Tutorials)
-* [Workflow Segmentation](https://github.com/PerkTutor/WorkflowSegmentation/wiki/Tutorials)
+* [Perk Evaluator](https://github.com/PerkTutor/PerkTutor/wiki/Tutorials:-Perk-Evaluator)
+* [Transform Recorder](https://github.com/PerkTutor/PerkTutor/wiki/Tutorials:-Transform-Recorder)
+* [Workflow Segmentation](https://github.com/PerkTutor/PerkTutor/wiki/Tutorials:-Workflow-Segmentation)
+* [Tissue Model Creator](https://github.com/PerkTutor/PerkTutor/wiki/Tutorials:-Tissue-Model-Creator)
