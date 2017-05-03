@@ -1,14 +1,12 @@
 ![PerkTutor Logo](https://f.cloud.github.com/assets/3238050/1724954/b55c4fe8-6278-11e3-84f4-520755ce485b.png)
 
-Welcome to the wiki for the Perk Tutor extension! The Perk Tutor is an extension for [3D Slicer](http://www.slicer.org) that contains modules for training in image-guided needle interventions. We also recommend checking out the [SlicerIGT](http://slicerigt.org/) extension for related modules.
+Perk Tutor is an extension for [3D Slicer](http://www.slicer.org). It contains modules which are designed to facilitate  image-guided interventions training. General information on Perk Tutor is on the overview webpage: http://www.perktutor.org.
 
-[PerkTutor Modules](https://github.com/PerkTutor/PerkTutor/wiki/PerkTutor-Modules)
+[Modules](https://github.com/PerkTutor/PerkTutor/wiki/Modules)
 
-[PerkTutor Tutorials](https://github.com/PerkTutor/PerkTutor/wiki/PerkTutor-Tutorials)
+[Tutorials](https://github.com/PerkTutor/PerkTutor/wiki/Tutorials)
 
-[PerkTutor Build Information](https://github.com/PerkTutor/PerkTutor/wiki/PerkTutor-Build-Information)
+[Build Information](https://github.com/PerkTutor/PerkTutor/wiki/Build-Information)
 
-[PerkTutor Overview Webpage](http://perktutor.github.io)
-
-Feature request? Bug? Question? Please use the [PerkTutor issue tracker](https://github.com/PerkTutor/PerkTutor/issues).
+[Contact](https://github.com/PerkTutor/PerkTutor/wiki/Contact)
 
