@@ -4,11 +4,17 @@ Please see the [SlicerIGT user tutorials](http://www.slicerigt.org/wp/user-tutor
 
 To use the Perk Tutor, the most pertinent tutorials are:
 
-* [Software installation tutorial](https://onedrive.live.com/redir?resid=7230D4DEC6058018!3101&authkey=!AAUo9vahA2-tB7g&ithint=file%2cpptx) (be sure to also install the Perk Tutor extension)
-* [Hardware connections tutorial](https://onedrive.live.com/redir?resid=7230D4DEC6058018!3110&authkey=!ABKoXhTQrIlY2D4&ithint=file%2cpptx)
-* [Pivot calibration tutorial](https://onedrive.live.com/redir?resid=7230D4DEC6058018!3128&authkey=!AMy-wgNHStEKsPU&ithint=file%2cpptx) (if you use a tracked needle)
-* [Tracked object visualization tutorial](https://onedrive.live.com/redir?resid=7230D4DEC6058018!3406&authkey=!AJXY-QTTsvAvQHo&ithint=file%2cpptx) (if you use a tracked phantom or model)
-* [Tracked ultrasound calibration tutorial](https://onedrive.live.com/redir?resid=7230D4DEC6058018!3712&authkey=!ACNGX3PqH0BLg74&ithint=file%2cpptx) (if you use a tracked ultrasound probe)
+* [Software installation tutorial](https://onedrive.live.com/view.aspx?resid=7230D4DEC6058018!3101&ithint=file%2cpptx&app=PowerPoint&authkey=!AAUo9vahA2-tB7g)
+(be sure to also install the Perk Tutor extension)
+* [Hardware connections tutorial](https://onedrive.live.com/view.aspx?resid=7230D4DEC6058018!20346&ithint=file%2cpptx&app=PowerPoint&authkey=!AGQkSCZOwjVYXw8)
+* [Pivot calibration tutorial](https://onedrive.live.com/view.aspx?resid=7230D4DEC6058018!3128&ithint=file%2cpptx&app=PowerPoint&authkey=!AMy-wgNHStEKsPU)
+(if you use a tracked needle)
+* [Landmark registration tutorial](https://onedrive.live.com/view.aspx?resid=7230D4DEC6058018!24624&ithint=file%2cpptx&app=PowerPoint&authkey=!AJlO_xg84-IhsVo)
+& [Tracked object visualization tutorial](https://onedrive.live.com/redir?resid=7230D4DEC6058018!3406&authkey=!AJXY-QTTsvAvQHo&ithint=file%2cpptx)
+(if you use a tracked phantom or model)
+* [Ultrasound calibration tutorial](https://onedrive.live.com/redir?resid=7230D4DEC6058018!3712&authkey=!ACNGX3PqH0BLg74&ithint=file%2cpptx)
+& [Tracked ultrasound visualization tutorial](https://onedrive.live.com/view.aspx?resid=7230D4DEC6058018!13505&ithint=file%2cpptx&app=PowerPoint&authkey=!ABVRs-qX_7k-rgY)
+(if you use a tracked ultrasound probe)
 
 For most Perk Tutor setups, it is recommended to track all of the tools, phantoms/patients, and operator's hands involved in the intervention. Tools should be calibrated and phantoms/patients should be registered using the above tutorials.
 
