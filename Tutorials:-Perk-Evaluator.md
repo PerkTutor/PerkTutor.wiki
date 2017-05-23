@@ -27,4 +27,4 @@ Note: A set of common metrics can be readily imported by clicking the "Download 
 1. To add a message, use the VCR-style controls to navigate to the desired time. Press the "Add Message" button, and enter the name of the message.
 1. To remove a message, select the desired message. Press the "Remove Message" button.
 1. To clear all messages, press the "Clear" Messages button.
-1. To save the messages with the recording, press the "Save" button. The procedure may be saved in the [(*.sqbr) or (*.xml) format](https://github.com/PerkTutor/PerkTutor/wiki/File-Formats).
+1. To save the messages with the recording, press the "Save" button. The procedure may be saved in the [(.sqbr) or (.xml) format](https://github.com/PerkTutor/PerkTutor/wiki/File-Formats).
