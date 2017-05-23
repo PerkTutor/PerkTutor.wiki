@@ -17,4 +17,4 @@
 1. Select the transforms and images to analyze using the "Transform selection(s)" and "Image selection(s)" selectors.
 1. To begin the real-time instruction, press the "Start" button. For each tool, the workflow will be automatically displayed. The instructions will also be recorded as messages in the recording.
 1. To stop the real-time instruction, press the "Stop" button.
-1. To save the recording with the instructions, press the "Save" button. The procedure may be saved in the [(*.sqbr) or (*.xml) format](https://github.com/PerkTutor/PerkTutor/wiki/File-Formats).
+1. To save the recording with the instructions, press the "Save" button. The procedure may be saved in the [(.sqbr) or (.xml) format](https://github.com/PerkTutor/PerkTutor/wiki/File-Formats).
