@@ -1,3 +1,7 @@
+### Sequence Browser (*.sqbr)
+
+This follows the same format as the slicer scene data bundle (see [Saving Data](https://www.slicer.org/wiki/Documentation/Nightly/SlicerApplication/SavingData)). Except, only the sequence browser node, the sequence nodes, and the proxy nodes are saved (all other nodes in the scene are ignored).
+
 ### Procedure Workflow Definition (*.xml):
 ```xml
 <WorkflowProcedure>
